@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<Ravi name="viewport" content="width=device-width, initial-scale=1">
+<title>Rajkumar00 - My Website</title>
+<style>
+body{font-family:Arial;background:#111;color:white;text-align:center;padding:20px}
+.box{background:#222;padding:20px;border-radius:15px;max-width:400px;margin:auto}
+input{padding:12px;width:80%;border-radius:10px;border:none;margin:10px}
+button{padding:12px 20px;background:#ffcc00;border:none;border-radius:10px;font-weight:bold}
+img{width:100%;border-radius:15px;margin-top:10px}
+a{color:#ffcc00}
+</style>
+</head>
+<body>
+<div class="box" id="lock">
+<h2>🔒 Rajkumar00 Website</h2>
+<p>Password daalo tabhi khulega</p>
+<input type="password" id="pass" placeholder="Password likho">
+<br><button onclick="check()">Open Website</button>
+<p id="msg"></p>
+</div>
+
+<div class="box" id="main" style="display:none">
+<h1>Raj Kumar Raj 👑</h1>
+<p>Meri personal website - photos, videos aur Instagram</p>
+<p>📸 Instagram: <a href="https://instagram.com/ravikumarraj680">ravikumarraj680</a></p>
+<h3>Meri Photos</h3>
+<img src="https://via.placeholder.com/400x300?text=Meri+Photo+1">
+<img src="https://via.placeholder.com/400x300?text=Meri+Photo+2">
+<h3>Meri Video</h3>
+<video width="100%" controls><source src=""></video>
+<p>Apna video yaha baad me daal dena</p>
+</div>
+
+<script>
+function check(){
+let p=document.getElementById("pass").value;
+if(p=="raj123"){
+document.getElementById("lock").style.display="none";
+document.getElementById("main").style.display="block";
+}else{
+document.getElementById("msg").innerHTML="Galat password hai!";
+}
+}
+</script>
+</body>
+</html>
